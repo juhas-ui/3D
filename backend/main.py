@@ -27,7 +27,7 @@ class ProjectSaveSchema(BaseModel):
 @app.get("/models")
 def get_3d_models():
     return [
-        {"id": "hoodie_01", "name": "Oversized Streetwear Hoodie", "category": "Hoodie", "url": "/assets/models/oversized_hoodie.glb"},
+        {"id": "hoodie_01", "name": "Oversized Streetwear Hoodie", "category": "Hoodie", "url": "/assets/models/hoodie.glb"},
         {"id": "tshirt_01", "name": "Classic Crewneck Tee", "category": "T-Shirt", "url": "/assets/models/tshirt.glb"},
         {"id": "jacket_01", "name": "Heavyweight Denim Jacket", "category": "Jacket", "url": "/assets/models/jacket.glb"},
     ]
